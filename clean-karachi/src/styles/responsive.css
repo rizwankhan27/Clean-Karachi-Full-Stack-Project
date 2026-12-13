@@ -1,0 +1,2 @@
+/* Extra breakpoints: small phones */
+@media(max-width:360px){.btn{width:100%}.brand-text small{display:none}}
